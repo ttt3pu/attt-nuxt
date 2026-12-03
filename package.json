@@ -31,7 +31,7 @@
     "@nuxt/eslint": "1.17.0",
     "@nuxt/fonts": "1.2.0",
     "@prisma/adapter-pg": "7.10.1",
-    "@vuepic/vue-datepicker": "14.0.0",
+    "@vuepic/vue-datepicker": "14.1.0",
     "@xmldom/xmldom": "0.9.12",
     "markdown-it": "15.0.3",
     "nuxt": "4.7.0",
